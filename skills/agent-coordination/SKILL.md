@@ -30,3 +30,11 @@ Observe qualidade, retrabalho, tempo e custo por tarefa concluída quando dispon
 Inclua objetivo; escopo de arquivos e operações; contexto e instruções locais; decisões tomadas; critérios de aceitação; comandos/resultados reais; riscos e pendências; branch/worktree e responsável pela integração se existirem. Preserve o contexto já descoberto em vez de repassar somente o pedido inicial.
 
 O orquestrador confere o resultado integrado pela [matriz](../project-workflow/references/validation.md) e critérios da tarefa. Resolva conflitos materiais com evidência e instruções aplicáveis; relate decisões e limites que restarem.
+
+## Execução sequencial por ondas (`WAVE_PLAN.md`)
+
+Em projetos novos ou grandes conduzidos por agentes autônomos (como Codex ou Claude Code), divida a entrega em **ondas numeradas** registradas em `WAVE_PLAN.md`, onde cada onda:
+
+1. **Fecha um corte vertical verificável:** compila, passa em `typecheck`/`lint`/`test` e entrega comportamento real testável (com adaptadores ou fixtures determinísticas quando integrações externas entrarem na onda seguinte).
+2. **Congela contratos compartilhados cedo:** tipos de domínio, schemas de API e tokens visuais (`tokens.css`) nascem na primeira onda para evitar retrabalho estrutural nas seguintes.
+3. **Atualiza o estado ao concluir:** ao terminar uma onda, o agente marca os itens entregues em `WAVE_PLAN.md`, registra decisões relevantes e deixa o repositório limpo para a próxima onda.

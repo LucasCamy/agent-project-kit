@@ -30,6 +30,6 @@ Para página contada pelo scroll (seções fixadas, scrub, scroll horizontal, se
 
 Para travamentos na rolagem, em modais ou gavetas, ou animações que disparam antes de a pessoa chegar na seção, siga [a referência de fluidez e revelação por etapas](references/fluidez-e-revelacao.md): medir com os scripts do [kit](references/fluidez-kit/) antes e depois, corrigir pela causa medida e revelar por posição, só no compositor.
 
-Para app desktop (Electron ou Tauri: janela sem moldura, sempre por cima, bandeja, IPC, instalador), leia [a referência de app desktop](references/desktop-app.md). Para telas que chamam um LLM, leia também [a referência de apps com LLM](../project-workflow/references/llm-app.md).
+Para app desktop (Electron ou Tauri: janela sem moldura, sempre por cima, bandeja, IPC, instalador), leia [a referência de app desktop](references/desktop-app.md). Para telas que chamam um LLM, leia também [a referência de apps com LLM](../project-workflow/references/llm-app.md). Para centrais de observabilidade, telemetria em tempo real, streams SSE/logs, status pages e ações operacionais em infraestrutura, leia [a referência de operações em tempo real](references/realtime-ops-ui.md).
 
 Para uma ilustração isométrica que explique um conceito do produto, avalie [Anatomy como opção especializada](references/anatomy.md). Escolha pelo valor explicativo e pelo escopo; sua adoção preserva o fluxo Figma e a conferência no navegador.
